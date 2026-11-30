@@ -58,5 +58,5 @@ Operating System
 OS Architecture
 
 [64-bit]
-![Knowledge Test](./)
+![Computer Info](./Images/week2-task2-computerinfo.png)
 
