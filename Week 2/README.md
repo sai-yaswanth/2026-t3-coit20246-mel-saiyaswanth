@@ -59,5 +59,73 @@ OS Architecture
 
 [64-bit]
 
-![Computer Info](./Week%202/Week%202/Images/week2-task2-computerinfo.png)
+![Computer Info](./Week%202/Images/week2-task2-computerinfo.png)
+# TASK 3 Deploy Linux Web Server in VirtualBox
+1. Boot Manager and Linux Kernel
+
+After importing and starting the OpenWRT appliance in VirtualBox, I opened the Linux terminal to identify the boot manager and kernel information.
+
+Boot Manager: GRUB
+
+I identified GRUB as the boot manager by checking the /boot/grub directory. I used the command ls -la /boot/grub and found files such as boot.img, core.img and grub.cfg. I then used the command cat /boot/grub/grub.cfg to view the configuration file. It showed two boot options: OpenWrt and OpenWrt (failsafe). Based on these files and the configuration, I identified GRUB as the boot manager.
+
+Boot manager name: GRUB
+
+Boot manager version: Exact version not confirmed in the available system.
+
+Linux Kernel
+
+To find the Linux kernel version, I used the command uname -r in the terminal. The output displayed 5.10.161. I also checked the /boot directory and found a file named vmlinuz, which is the kernel image used by the system.
+
+Kernel name: Linux
+
+Kernel image: /boot/vmlinuz
+
+Kernel version: 5.10.161
+
+
+![Kernal](./Week%202/Images/week2-task3-kernel.png)
+
+
+2. My Description of VirtualBox and OpenWRT
+
+VirtualBox is a software that allows us to run another operating system inside our existing computer without changing the main operating system. It creates a virtual computer where we can install and test different operating systems. OpenWRT is a Linux-based operating system mainly designed for routers and networking devices. It helps users manage network connections, IP addresses, firewall settings and other network features. In this tutorial, I used VirtualBox to run OpenWRT as a virtual machine on my computer.
+
+
+![bootfiles](./Week%202/Images/week2-task3-bootfiles.png)
+
+![grub](./Week%202/Images/week2-task3-grub.png)
+
+
+3. AI-Generated Description
+
+Prompt used:
+
+"Explain VirtualBox and OpenWRT in simple English for a first-year IT student. Describe what each one is, what it is used for, and how they work together. Keep the explanation short and easy to understand."
+
+AI-generated description:
+
+VirtualBox is a virtualisation program that allows users to create and run virtual computers on their physical computers. It helps users install and test different operating systems without affecting their main system.
+
+OpenWRT is a free, open-source operating system based on Linux. It is mainly used in routers and networking devices to manage internet connections, network traffic, firewall settings and other networking functions.
+
+In this tutorial, VirtualBox provides the virtual computer, while OpenWRT is the operating system running inside it.
+
+4. Comparison and Comments
+
+My description and the AI-generated description explain the same basic idea. I explained VirtualBox as software that creates a virtual computer and OpenWRT as a Linux operating system used for networking devices. The AI-generated description used some technical words such as virtualisation and network traffic, which made it more detailed. My description was shorter and used simpler words. Both descriptions helped me understand how VirtualBox and OpenWRT work together.
+
+# TASK 4 Browse to OpenWRT Websites
+
+![openwrt](./Week%202/Images/week2-task4-openwrt.png)
+
+
+![Openwrt system](./Week%202/Images/week2-task4-system.png)
+
+
+![Openwrt network](./Week%202/Images/week2-task4-network.png)
+
+
+
+
 
