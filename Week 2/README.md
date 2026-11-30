@@ -59,5 +59,5 @@ OS Architecture
 
 [64-bit]
 
-![Computer Info](./Week 2/Images/week2-task2-computerinfo.png)
+![Computer Info](./Week%202/Week%202/Images/week2-task2-computerinfo.png)
 
