@@ -1,7 +1,7 @@
 # Week 2 | Computer Systems and Applications
 
 ## TASK 1 Knowledge Test
-
+The following is the Screenshot of my Knowledge Test 2.
 ![Knowledge Test](./images/week2-task1-knowledgetest.png)
 
 ## TASK 2 View Your Computer Information
@@ -47,6 +47,7 @@ Operating System: [Microsoft Windows 11]
 OS Architecture: [64-bit]
 
 ![Computer Info](./images/week2-task2-computerinfo.png)
+Fig (T2a) computer info
 
 # TASK 3 Deploy Linux Web Server in VirtualBox
 
@@ -74,6 +75,7 @@ Kernel version: 5.10.161
 
 
 ![Kernal](./images/week2-task3-bootfiles.png)
+Fig (T2b) Bootfiles
 
 2. My Description of VirtualBox and OpenWRT
 
@@ -81,8 +83,9 @@ VirtualBox is a software that allows us to run another operating system inside o
 
 
 ![bootfiles](./images/week2-task3-grub.png)
+Fig (T2c) Grub
 
-![grub](./images/week2-task1-knowledgetest.png)
+![grub](./)
 
 3. AI-Generated Description
 
