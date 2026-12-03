@@ -27,6 +27,7 @@ The below screenshot gives the details of my computers addressses
 
 ![The addresses of my own computer](./images/week03-task2-ipconfig.png)
 
+
                                        
 ## Task 3. Ping Your Local Router
 ### Values of Delays
@@ -40,10 +41,13 @@ The below screenshot gives the details of my computers addressses
 
 There are different reasons why network delay can change. If my computer is far away from the Wi-Fi router, the signal may become weak and take more time to respond. Also, when many devices are connected to the same Wi-Fi, the network may become busy and cause some delay. Other things like nearby Wi-Fi networks, Bluetooth devices and router performance can also affect the connection. Using a Wi-Fi connection may sometimes give different response times compared to using an Ethernet cable.
 
-[Ping Local Router] (./
+
+
+![Ping Local Router](./images/week03-task03-pingrouter.png)
 
 
 ## Task 4. Ping your OpenWRT Linux Server
+
 ## Task 5. Academic Integrity Policy
 
 The five (5) levels of breach of academic integrity. 
