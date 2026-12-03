@@ -81,7 +81,7 @@ VirtualBox is a software that allows us to run another operating system inside o
 
 ![bootfiles](./images/week2-task3-grub.png)
 
-![grub](./Week%202/Images/week2-task3-grub.png)
+![grub](./images/week2-task1-knowledgetest.png)
 
 
 3. AI-Generated Description
