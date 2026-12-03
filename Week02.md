@@ -1,10 +1,12 @@
 # Week 2 | Computer Systems and Applications
 
 ## TASK 1 Knowledge Test
-![Knowledge Test](./images/week2-task1-knowledgetest.png)
-## TASK 2 View Your Computer Information
-In this task, I used Windows PowerShell to check the hardware and operating system information of my computer. I wanted to understand what processor my computer uses, how much RAM is available, how much disk space I have and which version of Windows is installed.
 
+![Knowledge Test](./images/week2-task1-knowledgetest.png)
+
+## TASK 2 View Your Computer Information
+
+In this task, I used Windows PowerShell to check the hardware and operating system information of my computer. I wanted to understand what processor my computer uses, how much RAM is available, how much disk space I have and which version of Windows is installed.
 2. Commands Used
 
 First, I opened Windows PowerShell and used the cd $home command to move to my home directory. After that, I ran different commands to collect the computer information.
@@ -26,7 +28,6 @@ Get-CimInstance Win32_LogicalDisk -Filter "DriveType=3" | Select-Object DeviceID
 To check the Windows version:
 
 Get-CimInstance Win32_OperatingSystem | Select-Object Caption, Version, OSArchitecture
-
 3. Computer Information
 
 After running these commands, I collected the following information about my computer.
@@ -48,6 +49,7 @@ OS Architecture: [64-bit]
 ![Computer Info](./images/week2-task2-computerinfo.png)
 
 # TASK 3 Deploy Linux Web Server in VirtualBox
+
 1. Boot Manager and Linux Kernel
 
 After importing and starting the OpenWRT appliance in VirtualBox, I opened the Linux terminal to identify the boot manager and kernel information.
@@ -73,7 +75,6 @@ Kernel version: 5.10.161
 
 ![Kernal](./images/week2-task3-bootfiles.png)
 
-
 2. My Description of VirtualBox and OpenWRT
 
 VirtualBox is a software that allows us to run another operating system inside our existing computer without changing the main operating system. It creates a virtual computer where we can install and test different operating systems. OpenWRT is a Linux-based operating system mainly designed for routers and networking devices. It helps users manage network connections, IP addresses, firewall settings and other network features. In this tutorial, I used VirtualBox to run OpenWRT as a virtual machine on my computer.
@@ -82,7 +83,6 @@ VirtualBox is a software that allows us to run another operating system inside o
 ![bootfiles](./images/week2-task3-grub.png)
 
 ![grub](./images/week2-task1-knowledgetest.png)
-
 
 3. AI-Generated Description
 
@@ -106,14 +106,23 @@ My description and the AI-generated description explain the same basic idea. I e
 
 ![openwrt](./images/week2-task4-openwrt.png)
 
+# System Details:
 
-![Openwrt system](./Week%202/Images/week2-task4-system.png)
+Hostname: Openwrt
+Model: innotek GmbH VirtualBox
+Architecture: 12th Gen Intel(R) Core(TM) i5-1240p
+Target Platform: x86/64
+Kernel Version: 5.10.161
+
+![Openwrt system](./images/week2-task4-system.png)
 
 # Network Details:
+
 Protocol: DHCP client
 Address: 10.0.3.15/24
 Gateway: 10.0.3.2
 DNS 1: 192.168.1.1
+
 ![Openwrt network](./images/week2-task4-network.png)
 
 
