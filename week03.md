@@ -4,6 +4,27 @@
 I have done Knowledge Test
 ## Task 2. View Your Addresses
 
+- **IPv4 Address**:	Identifies your computer on an IPv4 network
+- **IPv6 Address**	Identifies your computer on an IPv6 network
+- **Physical Address (MAC)**	Uniquely identifies your network adapter at the hardware level.
+- **Subnet Mask**	Identifies which portion of the IPv4 address represents the network and which represents the host.
+- **Default Gateway**	Identifies the router that forwards traffic from your local network to other networks or the internet.
+- **DNS Server**	Identifies the server that translates domain names into IP addresses.
+- **DHCP Server**	Identifies the server that automatically assigns IP configuration to your computer.
+
+| Network Information | Computer's Details |
+| --- | --- |
+| Host Name | yashwanth |
+| IPv4 Address | 192.168.56.1 (Preferred) |
+| IPv6 Address | fd00::a9d9:250:a213:6a98 (Preferred) |
+| MAC Address | 58-CE-2A-39-78-E4 |
+| Subnet Mask | 255.255.255.0 |
+| Default Gateway | 192.168.1.1 |
+| DNS Server | fe80::8e86:ddff:fe3b:dc61%3 |
+| DHCP Server | 192.168.1.1 |
+
+[! The addresses of my own computer] (./
+                                       
 ## Task 3. Ping Your Local Router
 ## Task 4. Ping your OpenWRT Linux Server
 ## Task 5. Academic Integrity Policy
