@@ -1,7 +1,8 @@
 # Week 2 | Computer Systems and Applications
 
 ## TASK 1 Knowledge Test
-The following is the Screenshot of my Knowledge Test 2.
+- The following is the Screenshot of my Knowledge Test 2.
+- 
 ![Knowledge Test](./images/week2-task1-knowledgetest.png)
 
 ## TASK 2 View Your Computer Information
@@ -9,25 +10,22 @@ The following is the Screenshot of my Knowledge Test 2.
 In this task, I used Windows PowerShell to check the hardware and operating system information of my computer. I wanted to understand what processor my computer uses, how much RAM is available, how much disk space I have and which version of Windows is installed.
 2. Commands Used
 
-First, I opened Windows PowerShell and used the cd $home command to move to my home directory. After that, I ran different commands to collect the computer information.
-
-The following commands were used:
-
-To check the processor:
+- To check the processor:
 
 Get-CimInstance Win32_Processor | Select-Object Name
 
-To check the RAM:
+- To check the RAM:
 
 Get-CimInstance Win32_ComputerSystem | Select-Object TotalPhysicalMemory
 
-To check the disk size and free space:
+- To check the disk size and free space:
 
 Get-CimInstance Win32_LogicalDisk -Filter "DriveType=3" | Select-Object DeviceID, Size, FreeSpace
 
-To check the Windows version:
+- To check the Windows version:
 
 Get-CimInstance Win32_OperatingSystem | Select-Object Caption, Version, OSArchitecture
+
 3. Computer Information
 
 After running these commands, I collected the following information about my computer.
@@ -52,7 +50,6 @@ Fig (T2) computer info
 # TASK 3 Deploy Linux Web Server in VirtualBox
 
 1. Boot Manager and Linux Kernel
-After importing and starting the OpenWRT appliance in VirtualBox, I opened the Linux terminal to identify the boot manager and kernel information.
 Boot Manager: GRUB
 I identified GRUB as the boot manager by checking the /boot/grub directory. I used the command ls -la /boot/grub and found files such as boot.img, core.img and grub.cfg.
 I then used the command cat /boot/grub/grub.cfg to view the configuration file. It showed two boot options: OpenWrt and OpenWrt (failsafe).
