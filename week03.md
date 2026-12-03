@@ -23,9 +23,12 @@ I have done Knowledge Test
 | DNS Server | fe80::8e86:ddff:fe3b:dc61%3 |
 | DHCP Server | 192.168.1.1 |
 
-[! The addresses of my own computer] (./
+The below screenshot gives the details of my computers addressses
+![The addresses of my own computer](./images/week03-task2-ipconfig.png)
+
                                        
 ## Task 3. Ping Your Local Router
+
 ## Task 4. Ping your OpenWRT Linux Server
 ## Task 5. Academic Integrity Policy
 
