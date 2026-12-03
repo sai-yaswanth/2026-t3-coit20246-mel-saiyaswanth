@@ -31,35 +31,22 @@ Get-CimInstance Win32_OperatingSystem | Select-Object Caption, Version, OSArchit
 
 After running these commands, I collected the following information about my computer.
 
-Component
+Component Information
 
-Information
+Processor (CPU): [12th Gen intel(R) core(TM) i5-1240p]
 
-Processor (CPU)
+Total RAM: [16849297408 bytes]
 
-[12th Gen intel(R) core(TM) i5-1240p]
+Disk Size: [492259241984 bytes]
 
-Total RAM
+Free Disk Space: [260733243392 bytes]
 
-[16849297408 bytes]
+Operating System: [Microsoft Windows 11]
 
-Disk Size
-
-[492259241984 bytes]
-
-Free Disk Space
-
-[260733243392 bytes]
-
-Operating System
-
-[Microsoft Windows 11]
-
-OS Architecture
-
-[64-bit]
+OS Architecture: [64-bit]
 
 ![Computer Info](./images/week2-task2-computerinfo.png)
+
 # TASK 3 Deploy Linux Web Server in VirtualBox
 1. Boot Manager and Linux Kernel
 
