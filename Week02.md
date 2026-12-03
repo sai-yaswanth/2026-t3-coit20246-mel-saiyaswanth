@@ -104,7 +104,7 @@ My description and the AI-generated description explain the same basic idea. I e
 
 # TASK 4 Browse to OpenWRT Websites
 
-![openwrt](./Week%202/Images/week2-task4-openwrt.png)
+![openwrt](./images/week2-task4-openwrt.png)
 
 
 ![Openwrt system](./Week%202/Images/week2-task4-system.png)
