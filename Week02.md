@@ -109,8 +109,12 @@ My description and the AI-generated description explain the same basic idea. I e
 
 ![Openwrt system](./Week%202/Images/week2-task4-system.png)
 
-
-![Openwrt network](./Week%202/Images/week2-task4-network.png)
+# Network Details:
+Protocol: DHCP client
+Address: 10.0.3.15/24
+Gateway: 10.0.3.2
+DNS 1: 192.168.1.1
+![Openwrt network](./images/week2-task4-network.png)
 
 
 
