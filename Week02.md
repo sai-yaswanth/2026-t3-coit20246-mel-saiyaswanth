@@ -71,7 +71,7 @@ Kernel image: /boot/vmlinuz
 Kernel version: 5.10.161
 
 
-![Kernal](./Week%202/Images/week2-task3-kernel.png)
+![Kernal](./images/week2-task3-bootfiles.png)
 
 
 2. My Description of VirtualBox and OpenWRT
