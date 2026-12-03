@@ -59,7 +59,7 @@ OS Architecture
 
 [64-bit]
 
-![Computer Info](./Week%202/Images/week2-task2-computerinfo.png)
+![Computer Info](./images/week2-task2-computerinfo.png)
 # TASK 3 Deploy Linux Web Server in VirtualBox
 1. Boot Manager and Linux Kernel
 
