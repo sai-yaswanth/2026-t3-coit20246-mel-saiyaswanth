@@ -47,7 +47,7 @@ Operating System: [Microsoft Windows 11]
 OS Architecture: [64-bit]
 
 ![Computer Info](./images/week2-task2-computerinfo.png)
-Fig (T2a) computer info
+Fig (T2) computer info
 
 # TASK 3 Deploy Linux Web Server in VirtualBox
 
@@ -75,7 +75,8 @@ Kernel version: 5.10.161
 
 
 ![Kernal](./images/week2-task3-bootfiles.png)
-Fig (T2b) Bootfiles
+
+  Fig (T3a) Bootfiles
 
 2. My Description of VirtualBox and OpenWRT
 
@@ -83,9 +84,11 @@ VirtualBox is a software that allows us to run another operating system inside o
 
 
 ![bootfiles](./images/week2-task3-grub.png)
-Fig (T2c) Grub
 
-![grub](./)
+   Fig (T3b) Grub
+
+![grub](./images/week2-task3-grub.png)
+   Fig (T3c) 
 
 3. AI-Generated Description
 
@@ -109,6 +112,8 @@ My description and the AI-generated description explain the same basic idea. I e
 
 ![openwrt](./images/week2-task4-openwrt.png)
 
+Fig (T4a) OpenWRT
+
 # System Details:
 
 Hostname: Openwrt
@@ -119,6 +124,8 @@ Kernel Version: 5.10.161
 
 ![Openwrt system](./images/week2-task4-system.png)
 
+Fig (T4b) System Details
+
 # Network Details:
 
 Protocol: DHCP client
@@ -127,6 +134,8 @@ Gateway: 10.0.3.2
 DNS 1: 192.168.1.1
 
 ![Openwrt network](./images/week2-task4-network.png)
+
+Fig (T4c) Network Details
 
 
 
