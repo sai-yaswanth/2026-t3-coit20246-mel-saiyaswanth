@@ -1,7 +1,7 @@
 # Week 2 | Computer Systems and Applications
 
 ## TASK 1 Knowledge Test
-![Knowledge Test](./Week%202/Images/week2-task1-knowledgetest.png)
+![Knowledge Test](./images/week2-task1-knowledgetest.png)
 ## TASK 2 View Your Computer Information
 In this task, I used Windows PowerShell to check the hardware and operating system information of my computer. I wanted to understand what processor my computer uses, how much RAM is available, how much disk space I have and which version of Windows is installed.
 
