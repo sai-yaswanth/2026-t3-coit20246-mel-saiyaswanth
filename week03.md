@@ -84,6 +84,8 @@ The five (5) levels of breach of academic integrity.
 - Substantial academic misconduct - level 4
  
 - Serious academic misconduct - level 5
+
+[View My PDF](https://delivery-cqucontenthub.stylelabs.cloud/api/public/content/student-academic-integrity-policy-and-procedure-938665.pdf)
  
 ## Task 7. Find Addresses of a Website
 ### 1. Website Selected
