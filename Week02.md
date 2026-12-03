@@ -79,7 +79,7 @@ Kernel version: 5.10.161
 VirtualBox is a software that allows us to run another operating system inside our existing computer without changing the main operating system. It creates a virtual computer where we can install and test different operating systems. OpenWRT is a Linux-based operating system mainly designed for routers and networking devices. It helps users manage network connections, IP addresses, firewall settings and other network features. In this tutorial, I used VirtualBox to run OpenWRT as a virtual machine on my computer.
 
 
-![bootfiles](./Week%202/Images/week2-task3-bootfiles.png)
+![bootfiles](./images/week2-task3-grub.png)
 
 ![grub](./Week%202/Images/week2-task3-grub.png)
 
