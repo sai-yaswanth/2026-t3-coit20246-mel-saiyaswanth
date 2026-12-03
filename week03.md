@@ -160,14 +160,20 @@ I used the Ookla Speedtest website to check my internet connection speed at diff
 
 | Time      | Download Speed | Upload Speed | Ping |
 |-----------|----------------|--------------|------|
-| Morning   | To be recorded | To be recorded | To be recorded |
-| Afternoon | To be recorded | To be recorded | To be recorded |
-| Evening   | To be recorded | To be recorded | To be recorded |
+| Morning   | 57.41 Mbps | 9.74 Mbps | 45 ms |
+| Afternoon | 52.54 Mbps | 8.01 Mbps | 31 ms |
+| Evening   | 54.77 Mbps | 10.88 Mbps| 79 ms |
 
 ### 3. Discussion
 
 Internet speed can change at different times because of network congestion, the number of people using the internet, connected devices and Wi-Fi signal strength. During busy evening hours, more people may use the network, which can reduce the available speed.
 
 ### Screenshot's of the speed test
-![
+![Speed Test in Morning](./images/week03-task06-speedtest-morning.jpeg)
+- ### speed test in the morning
+![Speed Test in Afternoon](./images/week03-task06-speedtest-afternoon.jpeg)
+- ### speed test in the afternoon
+![Speed Test in Evening](./images/week03-task06-speedtest-evening.jpeg)
+- ### speed test in the evening
+
 
