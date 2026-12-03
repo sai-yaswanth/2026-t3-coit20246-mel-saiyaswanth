@@ -52,28 +52,19 @@ Fig (T2) computer info
 # TASK 3 Deploy Linux Web Server in VirtualBox
 
 1. Boot Manager and Linux Kernel
-
 After importing and starting the OpenWRT appliance in VirtualBox, I opened the Linux terminal to identify the boot manager and kernel information.
-
 Boot Manager: GRUB
-
-I identified GRUB as the boot manager by checking the /boot/grub directory. I used the command ls -la /boot/grub and found files such as boot.img, core.img and grub.cfg. I then used the command cat /boot/grub/grub.cfg to view the configuration file. It showed two boot options: OpenWrt and OpenWrt (failsafe). Based on these files and the configuration, I identified GRUB as the boot manager.
+I identified GRUB as the boot manager by checking the /boot/grub directory. I used the command ls -la /boot/grub and found files such as boot.img, core.img and grub.cfg.
+I then used the command cat /boot/grub/grub.cfg to view the configuration file. It showed two boot options: OpenWrt and OpenWrt (failsafe).
+ Based on these files and the configuration, I identified GRUB as the boot manager.
 
 Boot manager name: GRUB
-
 Boot manager version: Exact version not confirmed in the available system.
-
 Linux Kernel
-
 To find the Linux kernel version, I used the command uname -r in the terminal. The output displayed 5.10.161. I also checked the /boot directory and found a file named vmlinuz, which is the kernel image used by the system.
-
 Kernel name: Linux
-
 Kernel image: /boot/vmlinuz
-
 Kernel version: 5.10.161
-
-
 ![Kernal](./images/week2-task3-bootfiles.png)
 
   Fig (T3a) Bootfiles
