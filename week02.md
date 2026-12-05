@@ -3,7 +3,7 @@
 ## TASK 1 Knowledge Test
 - The following is the Screenshot of my Knowledge Test 2.
 - 
-![Knowledge Test](./images/week2-task1-knowledgetest.png)
+![Knowledge Test](./images/week02-task01-knowledgetest.png)
 
 ## TASK 2 View Your Computer Information
 
@@ -44,7 +44,7 @@ Operating System: [Microsoft Windows 11]
 
 OS Architecture: [64-bit]
 
-![Computer Info](./images/week2-task2-computerinfo.png)
+![Computer Info](./images/week02-task02-computerinfo.png)
 Fig (T2) computer info
 
 # TASK 3 Deploy Linux Web Server in VirtualBox
@@ -62,7 +62,7 @@ To find the Linux kernel version, I used the command uname -r in the terminal. T
 Kernel name: Linux
 Kernel image: /boot/vmlinuz
 Kernel version: 5.10.161
-![Kernal](./images/week2-task3-bootfiles.png)
+![Kernal](./images/week02-task03-bootfiles.png)
 
   Fig (T3a) Bootfiles
 
@@ -71,11 +71,11 @@ Kernel version: 5.10.161
 VirtualBox is a software that allows us to run another operating system inside our existing computer without changing the main operating system. It creates a virtual computer where we can install and test different operating systems. OpenWRT is a Linux-based operating system mainly designed for routers and networking devices. It helps users manage network connections, IP addresses, firewall settings and other network features. In this tutorial, I used VirtualBox to run OpenWRT as a virtual machine on my computer.
 
 
-![bootfiles](./images/week2-task3-grub.png)
+![bootfiles](./images/week02-task03-grub.png)
 
    Fig (T3b) Grub
 
-![grub](./images/week2-task3-grub.png)
+![grub](./images/week02-task03-grub.png)
    Fig (T3c) 
 
 3. AI-Generated Description
@@ -98,7 +98,7 @@ My description and the AI-generated description explain the same basic idea. I e
 
 # TASK 4 Browse to OpenWRT Websites
 
-![openwrt](./images/week2-task4-openwrt.png)
+![openwrt](./images/week02-task04-openwrt.png)
 
 Fig (T4a) OpenWRT
 
@@ -110,7 +110,7 @@ Architecture: 12th Gen Intel(R) Core(TM) i5-1240p
 Target Platform: x86/64
 Kernel Version: 5.10.161
 
-![Openwrt system](./images/week2-task4-system.png)
+![Openwrt system](./images/week02-task04-system.png)
 
 Fig (T4b) System Details
 
@@ -121,7 +121,7 @@ Address: 10.0.3.15/24
 Gateway: 10.0.3.2
 DNS 1: 192.168.1.1
 
-![Openwrt network](./images/week2-task4-network.png)
+![Openwrt network](./images/week02-task04-network.png)
 
 Fig (T4c) Network Details
 
