@@ -22,4 +22,5 @@ Part B: I created another network diagram with three switches. Two access switch
 
  ## Task 4. Analyse Ping Packet Capture 
  I captured the ping packets between my Windows host and the OpenWRT Linux guest using Wireshark. I applied the display filter arp || icmp to view only the ARP and ICMP packets.
+![Network Diagram](./images/
  
