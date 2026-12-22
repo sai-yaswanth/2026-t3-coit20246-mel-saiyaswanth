@@ -22,5 +22,28 @@ Part B: I created another network diagram with three switches. Two access switch
 
  ## Task 4. Analyse Ping Packet Capture 
  I captured the ping packets between my Windows host and the OpenWRT Linux guest using Wireshark. I applied the display filter arp || icmp to view only the ARP and ICMP packets.
-![Network Diagram](./images/
+![Network Diagram](./images/week04-task04-ping.png)
+- Draw.io file ([Network Diagram - Draw.io](./Images/week4-task4-ping.drawio)
+
+| Device        | IP Address   | MAC Address       |
+|---------------|--------------|-------------------|
+| Windows Host  | 192.168.56.1 | 0a:00:27:00:00:0d |
+| OpenWRT Guest | 192.168.56.2 | 08:00:27:cf:14:47 |
+
+
+![ARP Packet Diagram](./images/week04-task04-arp.png)
+- Draw.io file [ARP Diagram - Draw.io](./Images/week4-task4-arp.drawio)
+
+| Packet Component        | Size         |
+|-------------------------|--------------|
+| Ethernet II header      | 14 bytes     |
+| ARP message (data)      | 28 bytes     |
+| Footer (not captured)   | 0 bytes      |
+| **Total captured size** | **42 bytes** |
+
+
+![ICMP Packet Diagram](./images/week04-task04-icmp.png)
+- Draw.io file [ICMP Diagram - Draw.io](./Images/week4-task4-icmp.drawio)
+
+
  
