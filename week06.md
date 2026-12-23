@@ -16,3 +16,19 @@
 
 ![Web Page](./images/week06-task02-webpage.png)
 fig (2a)
+
+## Task 3. Capture HTTP Packets
+## Packet Capture Details
+
+| Detail | Result |
+|---|---|
+| Capture Tool | tcpdump |
+| Network Interface | eth0 |
+| File Name | http-12348641.pcap |
+| Packets Captured | 143 |
+| Packets Received by Filter | 143 |
+| Packets Dropped by Kernel | 0 |
+| File Size | 19589 Bytes |
+| Excluded Traffic | TCP Port 22 (SSH) |
+## HTTP Packet Capture File
+[HTTP Packet Capture](./Files/http-12348641.pcap)
