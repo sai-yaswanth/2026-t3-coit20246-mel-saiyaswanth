@@ -1,0 +1,42 @@
+<!doctype HTML>
+<html lang="eng">
+<head>
+<meta charset+"UTF-8">
+<title>My Student Web Page</title>
+<link rel="stylesheet" href="mystyle.css">
+</head>
+<body>
+<h1>Welcome to My Web Page</h1>
+<p>Name: Mallam Sai Yaswanth</p>
+<p>Student ID; 12348641</p>
+<p>Unit: COIT20246 Networking and Cyber Security</p>
+<button onclick="document.getElementById('datetime').textcontent = new Date().toLocalesString()">
+show date and time
+</button>
+<p id="datetime"></p>
+<a href="index.html">Back to Home Page</a>
+</body>
+</html>
+nano mystyle.css
+body{
+font-family: Arial, sans-serif;
+background-color: #f4f8fc;
+margin: 30px;
+}
+h1 {
+color:darkblue;
+}
+p{
+color:darkgreen;
+}
+#datetime{
+color:blue;
+font-weight;bold;
+}
+button{
+background-color; darkblue;
+color:white;
+padding; 10px
+cursor:pointer;
+ls -l /srv/www
+
