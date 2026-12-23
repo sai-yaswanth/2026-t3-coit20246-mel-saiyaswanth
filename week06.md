@@ -198,5 +198,58 @@ Acknowledgements are typically sent after receiving data.
 Sometimes TCP can delay an acknowledgement or acknowledge
 multiple packets together.
 
-#
+## Task 5. View Your Cookies
+# Task 5 – View Your Cookies
+
+## Website Visited
+
+Google – https://www.google.com/
+
+## Cookie Information
+
+In this task, I visited Google using Chrome and opened
+the Developer Tools by pressing Ctrl + Shift + I.
+I selected the Application tab and accessed the Cookies
+section under Storage.
+
+I observed several cookies that store information related
+to user preferences, account authentication, browser
+sessions and website security.
+
+## Cookies Identified
+
+| Cookie Name | Type of Information Stored / Purpose |
+|---|---|
+| AEC | Helps Google detect fraudulent activity, spam and misuse of its services. |
+| SID | Stores protected account and sign-in information used for authentication. |
+| HSID | Works with the SID cookie to protect account information and prevent unauthorised activity. |
+| NID | Stores user preferences such as preferred language, search settings and SafeSearch preferences. |
+| Other Cookies | Additional cookies were present with identifiers such as APISID, SSID, SIDCC and OSID. Their exact contents were not examined. |
+
+## Cookie Properties Observed
+
+| Property | Description |
+|---|---|
+| Name | Identifies the cookie. |
+| Value | Contains stored data or an identifier. |
+| Domain | Identifies the domain associated with the cookie. |
+| Path | Specifies where the cookie applies within the website. |
+| Expires | Indicates when the cookie expires. |
+| Size | Indicates the cookie's size in bytes. |
+| HttpOnly | Prevents JavaScript from directly accessing the cookie. |
+| Secure | Restricts cookie transmission to secure connections. |
+
+## Privacy and Security
+
+Some cookies contain sensitive account and session information.
+Sharing their values could create privacy and security risks.
+Therefore, I have not included the actual cookie values in
+my journal.
+
+
+
+## Reference
+
+Google – How Google uses cookies.
+https://policies.google.com/technologies/cookies
 
