@@ -208,3 +208,43 @@ CQUniversity Australia. Academic Misconduct – Understanding the Process.
 https://www.cqu.edu.au/study/experience/support/academic-integrity/academic-misconduct-understanding-the-process
 
 ## Task 5. IP Address Lookup
+# Task 5 – IP Address Lookup
+
+## Objective
+
+The purpose of this task is to understand how accurately an online IP address lookup website identifies my network and geographical location using two different Internet connections.
+
+Website used: https://whatismyipaddress.com/
+
+## Network 1 – Home Wi-Fi
+
+![Home Wi-Fi IP Lookup](./Images/week5-task5-wifi.png)
+
+## Network 2 – Mobile Hotspot
+
+![Mobile Hotspot IP Lookup](./Images/week5-task5-hotspot.png)
+
+## Comparison of IP Address Lookup Results
+
+| Detail | Home Wi-Fi | Mobile Hotspot |
+|---|---|---|
+| Public IPv4 Address | 124.170.32.3 | 101.117.127.218 |
+| Public IPv6 Address | Not Detected | 2405:6e00:282c:6eca:1994:feb:2f82:9850 |
+| Internet Service Provider | iiNET Limited | Vodafone Australia Pty Limited |
+| City | Melbourne | Melbourne |
+| State | Victoria | Victoria |
+| Country | Australia | Australia |
+| Exact Residential Address | Not Identified | Not Identified |
+
+## How Accurately Does It Identify My Location?
+
+In both tests, the website correctly identified my city as Melbourne, state as Victoria and country as Australia. However, it did not identify my exact residential address. This shows that IP address lookup websites can provide an approximate geographical location rather than an exact physical location.
+
+## What IP Address Is Identified?
+
+The website displayed the public IP addresses used by my Internet connections rather than my computer's private IPv4 address, which was 192.168.1.106 when connected to my home Wi-Fi. The public IPv4 address may be shared by multiple devices through Network Address Translation (NAT).
+
+## Why Are the IP Addresses Different?
+
+When I switched from home Wi-Fi to my mobile hotspot, both the public IPv4 address and Internet service provider changed. My home Wi-Fi was identified as iiNET, while my mobile hotspot was identified as Vodafone Australia. The mobile network also showed a public IPv6 address, whereas no public IPv6 address was detected on my home Wi-Fi.
+
