@@ -87,8 +87,7 @@ request for my student web page, 12348641.html.
 ![HTTP Packet Diagram](./images/week06-task04-http.png)
    fig(4a)
 
-- Draw.io File
--  
+- Draw.io File  
 [Original Draw.io File](./Images/week6-task4-http.drawio)
 
 ### Packet Size Details
