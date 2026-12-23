@@ -174,4 +174,37 @@ When PC1 sends a ping request to PC4, the packet first reaches Router R1 through
 
 ## Task 4. Academic Integrity Outcomes
 
+
+## Selected Scenario
+
+A student was struggling to complete an individual assignment before the deadline. The student asked a friend for their completed assignment, copied several sections and submitted them as their own work.
+
+## Academic Integrity Breach
+
+This situation involves plagiarism and unauthorised collaboration (collusion) if the friend knowingly shared their assignment for copying. The student should have started the assignment earlier, completed their own work and approached the lecturer for assistance when facing difficulties.
+
+## Outcomes According to CQU Policy
+
+According to CQUniversity's Student Academic Integrity Policy and Procedure, possible outcomes include academic integrity training, deduction of marks, failure of the assessment or more serious penalties. The severity of the breach and the final outcome depend on the circumstances, evidence and previous misconduct history.
+
+## Fairness of the Outcome
+
+In my opinion, an appropriate penalty is fair because every student is expected to complete their own work. Students who spend their time studying and completing assignments honestly should not be placed at a disadvantage compared to students who copy others' work.
+
+## Future Consequences
+
+Even if academic misconduct is not identified immediately, it can create problems in the future. The student may lack the knowledge and practical skills needed for their career. If the misconduct is discovered later, it may also affect their academic record, qualification and professional reputation.
+
+## Recommendations
+
+1. Students should complete their assignments independently, manage their time properly and acknowledge all sources used in their work.
+
+2. Students should seek guidance from their lecturers or the Academic Learning Centre when they face difficulties instead of copying or sharing individual assignments.
+
+## Reference
+
+CQUniversity Australia. Academic Misconduct – Understanding the Process.
+
+https://www.cqu.edu.au/study/experience/support/academic-integrity/academic-misconduct-understanding-the-process
+
 ## Task 5. IP Address Lookup
