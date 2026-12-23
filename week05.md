@@ -218,11 +218,13 @@ Website used: https://whatismyipaddress.com/
 
 ## Network 1 – Home Wi-Fi
 
-![Home Wi-Fi IP Lookup](./Images/week5-task5-wifi.png)
+![Home Wi-Fi IP Lookup](./images/week05-task05-homewifi.png)
+     fig (5a)
 
 ## Network 2 – Mobile Hotspot
 
-![Mobile Hotspot IP Lookup](./Images/week5-task5-hotspot.png)
+![Mobile Hotspot IP Lookup](./images/week05-task05-hotspot.png)
+      fig (5b)
 
 ## Comparison of IP Address Lookup Results
 
