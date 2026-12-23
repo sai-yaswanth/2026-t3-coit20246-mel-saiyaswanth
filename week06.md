@@ -15,3 +15,4 @@
 ## Web Page Screenshot
 
 ![Web Page](./images/week06-task02-webpage.png)
+fig (2a)
