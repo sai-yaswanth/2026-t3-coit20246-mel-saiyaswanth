@@ -31,4 +31,4 @@ fig (2a)
 | File Size | 19589 Bytes |
 | Excluded Traffic | TCP Port 22 (SSH) |
 ## HTTP Packet Capture File
-[HTTP Packet Capture](./Files/http-12348641.pcap)
+[HTTP Packet Capture](./images/http-12348641.pcap)
