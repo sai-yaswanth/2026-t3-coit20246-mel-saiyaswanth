@@ -82,6 +82,8 @@ The last four digits of my student ID are 8641, so I selected 86.41 as the first
 | Switch S2 | Ethernet Ports | Not Required | N/A |
 
 The switches operate at Layer 2 and do not require IP addresses for basic Ethernet frame forwarding.
+ ### Network Diagram
+ ![Network Diagram](./images/week05-task03-network-final.png)
 
 
 ## Task 4. Academic Integrity Outcomes
