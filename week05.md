@@ -57,7 +57,7 @@ to reach external networks when no more specific route exists.
 
 The last four digits of my student ID are 8641, so I selected 86.41 as the first two octets for LAN A. My teammate Sandeep's student ID ends with 6695, so LAN B starts with 66.95. For the WAN connection, we selected 10.0.0.0/24. All three networks use a /24 subnet mask.
 
-### Network Details
+## b) Network Details
 
 | Network | Network Address | Subnet Mask |
 |---|---|---|
@@ -84,6 +84,92 @@ The last four digits of my student ID are 8641, so I selected 86.41 as the first
 The switches operate at Layer 2 and do not require IP addresses for basic Ethernet frame forwarding.
  ### Network Diagram
  ![Network Diagram](./images/week05-task03-network-final.png)
+   fig(3a)
+
+ - Draw.io File
+ - [Original Draw.io File](./Images/week05-task03-network-final.drawio)
+
+LAN A consists of three computers connected to Switch S1, while LAN B consists of two computers connected to Switch S2. Each switch is connected to a router. Both routers are connected through a 1 Gb/s point-to-point Ethernet WAN link, allowing communication between the two LANs
+## c) Routing Tables
+
+### PC1, PC2 and PC3
+
+| Destination Network | Next Hop | Interface |
+|---|---|---|
+| 86.41.1.0/24 | Directly Connected | Ethernet |
+| 0.0.0.0/0 | 86.41.1.1 | Ethernet |
+
+### PC4 and PC5
+
+| Destination Network | Next Hop | Interface |
+|---|---|---|
+| 66.95.1.0/24 | Directly Connected | Ethernet |
+| 0.0.0.0/0 | 66.95.1.1 | Ethernet |
+
+### Router R1
+
+| Destination Network | Next Hop | Interface |
+|---|---|---|
+| 86.41.1.0/24 | Directly Connected | LAN |
+| 10.0.0.0/24 | Directly Connected | WAN |
+| 66.95.1.0/24 | 10.0.0.2 | WAN |
+
+### Router R2
+
+| Destination Network | Next Hop | Interface |
+|---|---|---|
+| 66.95.1.0/24 | Directly Connected | LAN |
+| 10.0.0.0/24 | Directly Connected | WAN |
+| 86.41.1.0/24 | 10.0.0.1 | WAN |
+
+### Switch S1 and Switch S2
+
+Both switches maintain MAC address tables instead of IP routing tables because they operate at the Data Link Layer.
+
+## d) ICMP/IP Packet Diagram
+
+Consider PC1 sending an ICMP Echo Request to PC4. The packet is captured at the outgoing WAN interface of Router R1.
+
+![ICMP Packet Diagram](./images/week05-task03-icmp-final.png)
+fig(3b)
+ - Draw.io File
+
+- [Original Draw.io File](./images/week05-task03-icmp-final.drawio)
+
+### Packet Details
+
+| Packet Field | Value |
+|---|---|
+| Source IP Address | 86.41.1.10 |
+| Destination IP Address | 66.95.1.10 |
+| Source MAC Address | Router R1 WAN Interface |
+| Destination MAC Address | Router R2 WAN Interface |
+| IPv4 Protocol Number | 1 (ICMP) |
+| ICMP Type | 8 (Echo Request) |
+| ICMP Code | 0 |
+
+### Packet Components
+
+| Packet Component | Size |
+|---|---|
+| Ethernet II Header | 14 Bytes |
+| IPv4 Header | 20 Bytes (without options) |
+| ICMP Header | 8 Bytes |
+| ICMP Data | Variable Size |
+| Ethernet FCS | 4 Bytes (often not captured) |
+
+### MAC Addresses at Each Stage
+
+| Transmission | Source MAC Address | Destination MAC Address |
+|---|---|---|
+| PC1 to Router R1 | PC1 Ethernet Interface | R1 LAN Interface |
+| Router R1 to Router R2 | R1 WAN Interface | R2 WAN Interface |
+| Router R2 to PC4 | R2 LAN Interface | PC4 Ethernet Interface |
+
+### Explanation
+
+When PC1 sends a ping request to PC4, the packet first reaches Router R1 through Switch S1. Router R1 checks its routing table and forwards the packet to Router R2 through the WAN link. Router R2 then forwards the packet to PC4 through Switch S2. The source and destination IP addresses remain the same throughout the communication, but the MAC addresses change at each routed hop.
+
 
 
 ## Task 4. Academic Integrity Outcomes
